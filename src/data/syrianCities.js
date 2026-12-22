@@ -1,0 +1,22 @@
+
+export const syrianCities = [
+  { nameAr: "إدلب", city: "Idlib", country: "SY" },
+  { nameAr: "دمشق", city: "Damascus", country: "SY" },
+  { nameAr: "حلب", city: "Aleppo", country: "SY" },
+  { nameAr: "حمص", city: "Homs", country: "SY" },
+  { nameAr: "حماة", city: "Hama", country: "SY" },
+  { nameAr: "اللاذقية", city: "Latakia", country: "SY" },
+  { nameAr: "طرطوس", city: "Tartus", country: "SY" },
+  { nameAr: "درعا", city: "Daraa", country: "SY" },
+  { nameAr: "السويداء", city: "As Suwayda", country: "SY" },
+  { nameAr: "القنيطرة", city: "Quneitra", country: "SY" },
+  { nameAr: "دير الزور", city: "Deir ez-Zor", country: "SY" },
+  { nameAr: "الرقة", city: "Raqqa", country: "SY" },
+  { nameAr: "الحسكة", city: "Al Hasakah", country: "SY" },
+  { nameAr: "القامشلي", city: "Qamishli", country: "SY" },
+  { nameAr: "منبج", city: "Manbij", country: "SY" },
+  { nameAr: "عفرين", city: "Afrin", country: "SY" },
+  { nameAr: "جبلة", city: "Jableh", country: "SY" },
+  { nameAr: "تدمر", city: "Palmyra", country: "SY" },
+  { nameAr: "البوكمال", city: "Al Bukamal", country: "SY" },
+];
