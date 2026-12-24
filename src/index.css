@@ -185,14 +185,55 @@ input[type="date"] {
 /* التجاوب مع شاشات الموبايل والتابلت */
 @media (max-width: 900px) {
   .main-box {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr); /* بطاقتان في كل صف على الموبايل */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     gap: 15px;
-    padding: 0 15px;
+    padding: 20px 15px;
+  }
+  .top-bar {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 24px;
+    width: 100%;
+    text-align: center;
+  }
+
+  select ,
+  input[type = "date"] {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+    width: 100%;
   }
 
   .mini-time {
-    width: 100%; /* لتأخذ البطاقة عرض العمود بالكامل */
+    width: 100%;
+    max-width: 100%;
+    height: 135px; /* لتأخذ البطاقة عرض العمود بالكامل */
+  }
+  .inner-name{
+    font-size: 19px;
+    height: 24px;
+  }
+  .clock{
+    font-size: 19px;
+    height: 90px;
+  }
+  .azkar-box,
+  .quran-box {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 15px;
   }
 }
 
