@@ -742,6 +742,28 @@ h2 {
   color: #fca5a5;
 }
 
+
+.quran-reader {
+  max-height: none !important;
+  height: auto !important;
+  overflow: visible !important;
+  overflow-x: hidden !important;
+}
+
+/* منع ظهور السكرول الأفقي داخل مشغل القرآن */
+.quran-player-bar {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* منع تجاوز محتويات صندوق القرآن */
+.quran-box {
+  overflow-x: hidden;
+}
+
+.quran-main-audio {
+  max-width: 100%;
+}
 /* ================= قسم القبلة ================= */
 .qibla-box {
   margin-top: 20px;
@@ -1020,4 +1042,419 @@ h2 {
   .tab-btn {
     flex: 1 1 45%;
   }
+}
+
+
+
+
+
+
+
+
+
+
+
+ /* =====================================================
+الوضع النهاري والليلي - Stay Prayer
+===================================================== */
+
+/* زر تبديل الوضع */
+.theme-toggle-btn {
+background: linear-gradient(135deg, #D4AF37, #B68D24);
+color: #102A2A;
+border: 1px solid #D4AF37;
+padding: 9px 18px;
+border-radius: 20px;
+font-family: 'Cairo', sans-serif;
+font-size: 14px;
+font-weight: 800;
+cursor: pointer;
+transition: all 0.3s ease;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.theme-toggle-btn:hover {
+transform: translateY(-3px);
+box-shadow: 0 7px 20px rgba(212, 175, 55, 0.35);
+}
+
+/* انتقال ناعم بين الوضعين */
+body,
+.main-box,
+.mini-time,
+.azkar-box,
+.quran-box,
+.qibla-box,
+.meta-bar,
+.quran-reader,
+.quran-player-bar,
+.compass-ring {
+transition: background-color 0.3s ease, color 0.3s ease,
+border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* =====================================================
+الوضع النهاري
+===================================================== */
+
+body.light-mode {
+background-color: #F5F5EF;
+background-image: none;
+color: #183D35;
+color-scheme: light;
+}
+
+/* الصندوق الرئيسي */
+body.light-mode .main-box {
+background: rgba(255, 255, 255, 0.94);
+border: 1px solid rgba(182, 141, 36, 0.4);
+box-shadow: 0 15px 50px rgba(25, 55, 45, 0.12);
+color: #183D35;
+}
+
+/* العنوان */
+body.light-mode h1 {
+background: #E5F0E9;
+color: #9B7620;
+border-color: rgba(182, 141, 36, 0.5);
+text-shadow: none;
+}
+
+body.light-mode h2 {
+color: #183D35;
+}
+
+/* القوائم والحقول */
+body.light-mode select,
+body.light-mode input[type="date"],
+body.light-mode .muezzin-select,
+body.light-mode .surah-select,
+body.light-mode .quran-search,
+body.light-mode .quran-select {
+background: #FFFFFF;
+color: #183D35;
+border-color: #B89A45;
+color-scheme: light;
+}
+
+body.light-mode select option {
+background: #FFFFFF;
+color: #183D35;
+}
+
+/* شريط المعلومات */
+body.light-mode .meta-bar {
+background: #E8F1EB;
+color: #183D35;
+border: 1px solid #D3E2D8;
+}
+
+body.light-mode .date-badge {
+color: #183D35;
+}
+
+body.light-mode .countdown-badge {
+background: #F8F0D8;
+color: #183D35;
+border-color: #C6A64B;
+}
+
+body.light-mode .timer-digits {
+color: #96731F;
+}
+
+/* بطاقات الصلاة */
+body.light-mode .mini-time {
+background: linear-gradient(145deg, #FFFFFF, #E8F1EB);
+border-color: #C4A34B;
+box-shadow: 0 7px 20px rgba(25, 55, 45, 0.10);
+}
+
+body.light-mode .inner-name {
+background: linear-gradient(135deg, #D4AF37, #E8CC78);
+color: #183D35;
+}
+
+body.light-mode .clock {
+color: #183D35;
+}
+
+/* الصلاة القادمة */
+body.light-mode .mini-time.active-prayer,
+body.light-mode .mini-time.next-prayer {
+background: linear-gradient(145deg, #FFF8DF, #EAF3E9);
+border-color: #D4AF37;
+box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+body.light-mode .mini-time.active-prayer .inner-name,
+body.light-mode .mini-time.next-prayer .inner-name {
+background: linear-gradient(135deg, #E8CC78, #D4AF37);
+color: #183D35;
+}
+
+/* الأزرار */
+body.light-mode .tab-btn {
+background: #FFFFFF;
+color: #245347;
+border-color: #C6A64B;
+}
+
+body.light-mode .tab-btn:hover {
+background: #F8F0D8;
+}
+
+body.light-mode .tab-btn.active-tab {
+background: linear-gradient(135deg, #D4AF37, #B68D24);
+color: #183D35;
+border-color: #D4AF37;
+}
+
+body.light-mode .adhan-btn {
+background: #F1F5EF;
+color: #96731F;
+border-color: #C6A64B;
+}
+
+/* قسم الأذكار */
+body.light-mode .azkar-box {
+background: #FFFFFF;
+border-color: #D4AF37;
+color: #183D35;
+box-shadow: 0 5px 20px rgba(25, 55, 45, 0.08);
+}
+
+body.light-mode .azkar-header {
+color: #96731F;
+border-bottom-color: #E5D9B6;
+}
+
+body.light-mode .azkar-target {
+background: #F8F0D8;
+color: #72591D;
+}
+
+body.light-mode .progress-container {
+background: #E5EDE7;
+}
+
+body.light-mode .azkar-text {
+color: #183D35;
+}
+
+body.light-mode .azkar-virtue {
+background: #EDF4EF;
+color: #426456;
+border-color: #D5E4D9;
+}
+
+body.light-mode .add-zikr-form {
+border-top-color: #E5D9B6;
+}
+
+body.light-mode .add-zikr-form textarea,
+body.light-mode .add-zikr-form input {
+background: #F8FAF7;
+color: #183D35;
+border-color: #C6A64B;
+}
+
+body.light-mode .next-zikr-btn {
+color: #96731F;
+border-color: #C6A64B;
+}
+body.light-mode .next-zikr-btn:hover {
+background: #F8F0D8;
+}
+
+body.light-mode .delete-zikr-btn {
+color: #DC2626;
+}
+
+/* قسم القرآن */
+body.light-mode .quran-box {
+background: #FFFFFF;
+border-color: #D4AF37;
+color: #183D35;
+box-shadow: 0 5px 20px rgba(25, 55, 45, 0.08);
+}
+
+body.light-mode .quran-header {
+color: #96731F;
+border-bottom-color: #E5D9B6;
+}
+
+body.light-mode .toggle-quran-btn {
+background: #F8F0D8;
+color: #96731F;
+border-color: #C6A64B;
+}
+
+body.light-mode .quran-reader {
+background: #F8FAF5;
+border-color: #D8E3D8;
+color: #183D35;
+}
+
+body.light-mode .surah-title,
+body.light-mode .quran-surah-header h3 {
+color: #96731F;
+}
+
+body.light-mode .bismillah {
+color: #426456;
+}
+
+body.light-mode .ayahs-container {
+color: #183D35;
+}
+
+body.light-mode .ayah-number {
+color: #A17D25;
+}
+
+body.light-mode .loading-text {
+color: #96731F;
+}
+
+body.light-mode .quran-resume-bar {
+background: #F8F0D8;
+color: #72591D;
+}
+
+body.light-mode .quran-surah-header {
+border-bottom-color: #E5D9B6;
+}
+
+body.light-mode .quran-player-bar {
+background: #EDF4EF;
+border-color: #D5E4D9;
+}
+
+body.light-mode .quran-now-playing {
+color: #96731F;
+}
+
+body.light-mode .quran-ayah-row {
+border-bottom-color: #E1E9E1;
+}
+
+body.light-mode .active-ayah {
+background: #F8F0D8;
+}
+
+body.light-mode .ayah-badge-btn {
+color: #96731F;
+}
+
+body.light-mode .quran-error {
+color: #DC2626;
+}
+
+/* قسم القبلة */
+body.light-mode .qibla-box {
+background: #FFFFFF;
+border-color: #D4AF37;
+color: #183D35;
+box-shadow: 0 5px 20px rgba(25, 55, 45, 0.08);
+}
+
+body.light-mode .qibla-header h3 {
+color: #96731F;
+}
+
+body.light-mode .qibla-bearing {
+background: #F8F0D8;
+color: #96731F;
+}
+
+body.light-mode .qibla-location,
+body.light-mode .qibla-hint {
+color: #426456;
+}
+
+body.light-mode .compass-ring {
+background: radial-gradient(circle, #FFFFFF 0%, #E8F1EB 100%);
+border-color: #C6A64B;
+}
+
+body.light-mode .compass-n {
+color: #DC2626;
+}
+
+body.light-mode .qibla-status {
+color: #96731F;
+}
+
+/* أشرطة ومكونات إضافية */
+body.light-mode .info-bar {
+color: #183D35;
+}
+
+/* تحسين زر الوضع في الهاتف */
+@media (max-width: 600px) {
+.theme-toggle-btn {
+width: 100%;
+padding: 10px;
+}
+}
+
+
+
+/* زر تبديل الوضع الليلي والنهاري */
+.theme-switch {
+width: 65px;
+height: 34px;
+border: 2px solid #c9a44c;
+border-radius: 30px;
+padding: 3px;
+cursor: pointer;
+position: relative;
+display: flex;
+align-items: center;
+transition: all 0.4s ease;
+background: #102b40;
+direction: ltr;
+}
+
+.theme-switch-icon {
+width: 26px;
+height: 26px;
+border-radius: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 17px;
+background: #c9a44c;
+position: absolute;
+left: 3px;
+transition: all 0.4s ease;
+box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.theme-switch.light {
+background: #dceef8;
+}
+
+.theme-switch.light .theme-switch-icon {
+left: 32px;
+background: #fff;
+}
+
+.theme-switch.dark .theme-switch-icon {
+left: 3px;
+}
+
+.theme-switch:hover {
+transform: scale(1.07);
+box-shadow: 0 0 12px rgba(201,164,76,0.4);
+}
+
+.theme-switch:active .theme-switch-icon {
+transform: scale(0.85);
+}
+
+.theme-switch:focus-visible {
+outline: 2px solid #c9a44c;
+outline-offset: 3px;
 }
